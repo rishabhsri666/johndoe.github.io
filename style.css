@@ -1,0 +1,207 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header{
+    text-align: center;
+    margin: 0 0 10px 0;
+    padding: 10px;
+    background-color: #333652;
+    color: #fff;
+    box-shadow: 0px 4px 25px #5e7d98;
+    
+}
+
+nav {
+    padding: 0.9rem;
+  }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+  }
+
+  nav li {
+    margin: 0 15px;
+  }
+
+  nav a {
+    color: #333652;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.5s;
+    text-shadow: 0px 4px 25px #5e7d98;
+  }
+
+  nav a:hover {
+    color: #FAD02C;
+  }
+
+.about{
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.about .logo img{
+  margin-left: 20px;
+  width: 440px;
+  height: 440px;
+  object-fit: cover;
+  border-radius: 20rem;
+  box-shadow: 0px 4px 25px #5e7d98;
+  border: 2px solid #5e7d98;
+  transition: width 0.3s ease, height 0.3s ease;
+
+  opacity: 0;
+  transform: translateX(100px);
+  animation: slideIn 1s ease-out forwards;
+}
+
+.about .intro{
+  margin: 0 50px;
+  background-color: #333652;
+  padding: 3rem;
+  border-radius: 1rem;
+  box-shadow: 0px 4px 25px #5e7d98;
+  max-width: 600px;
+  flex: 1;
+  
+}
+
+.about .intro p{
+  color: #fff;
+  font-size: 22px;
+  text-align: center;
+
+  opacity: 0;
+  transform: translateX(-100px);
+  animation: slideIn 1s ease-out forwards;
+}
+
+@keyframes slideIn {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .about {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about .logo img {
+    width: 250px;
+    height: 250px;
+    margin-left: 0;
+  }
+
+  .about .intro {
+    margin: 0;
+    padding: 1.5rem;
+    width: 90%;
+  }
+}
+
+#prj{
+  color: #333652;
+  text-shadow: 0px 4px 25px #5e7d98;
+  margin: 10px 10px 20px 10px;
+}
+
+#projects{
+  margin: 10px;
+  padding: 0.7rem;
+  color: white;
+  background-color: #333652;
+  border-radius: 1rem;
+  box-shadow: 0px 4px 25px #5e7d98;
+  display: flex;
+  justify-content: space-between; /* Or use gap instead */
+  gap: 2rem; /* adds consistent spacing between items */
+  flex-wrap: wrap; /* allows wrapping on small screens */
+  
+}
+
+.project{
+  margin: 15px;
+  background-color: #5e7d98;
+  flex: 1 1 30%; /* grow, shrink, basis */
+  min-width: 250px; /* prevent shrinking too small */
+  padding: 0.8rem;
+  border-radius: 10px;
+  box-shadow: 0px 0px 8px #ffffff;
+  
+}
+
+.project li{
+  list-style: none;
+}
+
+#contact{
+  margin: 2rem 10px 0 10px;
+}
+
+#contact h2{
+  color: #333652;
+  text-shadow: 0px 4px 25px #5e7d98;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 1500px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #333652;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form label {
+  color: white;
+  font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact-form button {
+  padding: 0.75rem;
+  background-color: #5e7d98;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover{
+  background-color: #FAD02C;
+  color: black;
+}
+
+footer{
+  text-align: center;
+  margin: 10px 0 0 0;
+  padding: 10px;
+  background-color: #333652;
+  color: #fff;
+  box-shadow: 0px 4px 25px #5e7d98;
+}
